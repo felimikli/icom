@@ -1,0 +1,4 @@
+queso 250
+carne 1000
+tomate 4
+lechuga 5

@@ -1,0 +1,10 @@
+RECETA: pizza
+harina 1000
+aceite 50
+queso 250
+tomate 2
+
+RECETA: bifes
+carne 500
+tomate 2
+lechuga 2
